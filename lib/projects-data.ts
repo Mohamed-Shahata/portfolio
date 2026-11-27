@@ -34,6 +34,101 @@ export interface Project extends ProjectLocalizedFields {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "star",
+    title: "Star — Integrated Facility Services Platform",
+    type: "Full Stack",
+    tagline:
+      "Comprehensive facility services platform for commercial & residential cleaning, landscaping, security, and pest control with cost calculator and marketer commission management.",
+    overview:
+      "A modern full-stack web platform built for integrated facility management services (cleaning, commercial landscaping, security, pest control, and maintenance). It provides customers with an interactive dynamic cost calculator and fast inspection booking, while offering management a comprehensive admin dashboard to oversee bookings, assign field supervisors, track marketer affiliate codes and monthly targets, and calculate commissions automatically.",
+    problem:
+      "Facility service providers struggle to provide transparent pricing, track inspection bookings efficiently, and manage commission-based marketing affiliates across different channels without scattered spreadsheets and manual follow-ups.",
+    solution:
+      "Engineered a full-stack Next.js and TypeScript platform with an interactive cost calculator based on facility type, area, and service frequency. Integrated an automated inspection scheduling workflow with instant WhatsApp notifications and a dedicated administrative dashboard for managing reservations, tracking marketer affiliate codes, and calculating monthly sales commissions.",
+    features: [
+      "Dynamic interactive cost estimation calculator (area, facility type, service frequency)",
+      "Instant inspection booking and automated status workflow (New, In Progress, Completed, Cancelled)",
+      "Marketer affiliate management system with referral code tracking and commission calculation",
+      "Monthly target tracking and real-time performance analytics for marketing teams",
+      "Administrative control panel for service catalog, pricing, bookings, and team assignment",
+      "Direct WhatsApp integration for customer support and instant booking confirmations",
+      "Responsive Arabic-first UI with dark/light visual identity and high-contrast typography",
+    ],
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma"],
+    architecture:
+      "Built with Next.js 16 App Router and TypeScript, utilizing Tailwind CSS for styling, Prisma ORM with PostgreSQL for persistent relational data, server actions and route handlers for secure API endpoints, and role-based access control protecting the administrative dashboard.",
+    challenges:
+      "Designing a flexible estimation algorithm that accommodates complex commercial service packages, while building an affiliate commission system that calculates tiers and quotas without race conditions under concurrent booking requests.",
+    lessonsLearned:
+      "Modularizing calculation business logic and isolating commission tracking into database transactions ensured data integrity and made scaling service packages straightforward.",
+    githubUrl: "https://github.com/Mohamed-Shahata/star",
+    liveUrl: "https://star-eta-sable.vercel.app",
+    relatedSlugs: ["premium-ecommerce-store", "erp-lite", "booking-platform"],
+    metrics: [
+      {
+        value: 4,
+        suffix: "+",
+        label: "Core Service Domains",
+        labelAr: "قطاعات خدمات متكاملة",
+      },
+      {
+        value: 100,
+        suffix: "%",
+        label: "Automated Booking & Commission Flow",
+        labelAr: "أتمتة الحجوزات والعمولات",
+      },
+      {
+        value: 14,
+        suffix: "+",
+        label: "Admin & Operations Screens",
+        labelAr: "شاشة تحكم وإدارة",
+      },
+    ],
+    images: [
+      "/images/projects/star.png",
+      "/images/projects/star/1.png",
+      "/images/projects/star/2.png",
+      "/images/projects/star/3.png",
+      "/images/projects/star/4.png",
+      "/images/projects/star/5.png",
+      "/images/projects/star/6.png",
+      "/images/projects/star/7.png",
+      "/images/projects/star/8.png",
+      "/images/projects/star/9.png",
+      "/images/projects/star/10.png",
+      "/images/projects/star/11.png",
+      "/images/projects/star/12.png",
+      "/images/projects/star/13.png",
+      "/images/projects/star/14.png",
+    ],
+    ar: {
+      title: "ستار — منصة الخدمات المتكاملة للمنشآت",
+      tagline:
+        "منصة متكاملة لخدمات النظافة واللاندسكيب والأمن والمكافحة مع حاسبة تكلفة تقديرية ونظام إدارة المسوقين والعمولات.",
+      overview:
+        "منصة ويب متكاملة (Full Stack) مخصصة لخدمات إدارة المرافق والمنشآت التجارية والسكنية (نظافة احترافية، لاندسكيب ومساحات خضراء، أمن وحراسة، مكافحة حشرات وقوارض، صيانة دورية). تمكّن العملاء من حساب التكلفة التقديرية بدقة وحجز مواعيد المعاينات فورياً، مع لوحة إدارة شاملة لإدارة طلبات الحجز، وتعيين المشرفين، ومتابعة فريق المسوقين بالعمولة وحساب تارجت المبيعات والعمولات آلياً.",
+      problem:
+        "صعوبة حصول العملاء على تسعير فوري وموثوق لخدمات المنشآت، وتشتت حجوزات المعاينات، بالإضافة إلى التعقيد في متابعة أكواد المسوقين وحساب عمولاتهم الشهرية يدوياً بدون نظام مركزي دقيق.",
+      solution:
+        "تطوير منصة متكاملة بـ Next.js وTypeScript توفر حاسبة أسعار تفاعلية بحسب نوع المنشأة والمساحة وتكرار الخدمة، مع مسار حجز معاينة سريع وإشعارات واتساب، ولوحة تحكم إدارية مركزية لمتابعة حالات الحجوزات، وإدارة أكواد المسوقين، وحساب العمولات ونسب تحقيق التارجت لحظياً.",
+      features: [
+        "حاسبة تكلفة تقديرية تفاعلية حسب مساحة المنشأة ونوع الخدمات وتكرارها",
+        "نظام حجز معاينة فورية ومتابعة مسار الطلب (جديد، قيد التنفيذ، مكتمل، ملغي)",
+        "نظام إدارة وتتبع المسوقين بالعمولة بواسطة أكواد إحالة مخصصة",
+        "متابعة تارجت المبيعات الشهري ونسب التحقيق وإجمالي العمولات المستحقة",
+        "لوحة تحكم إدارية شاملة لإدارة الخدمات، التسعير، الحجوزات وتعيين المشرفين",
+        "ربط مباشر مع واتساب لتأكيد الحجوزات والتواصل الفوري مع العملاء",
+        "واجهة مستخدم عربية بالكامل بتصميم عصري ومتجاوب مع جميع الأجهزة",
+      ],
+      architecture:
+        "معمارية Next.js 16 App Router مع TypeScript وTailwind CSS، مدعومة بقاعدة بيانات PostgreSQL عبر Prisma ORM للعمليات العلائقية، وServer Actions للعمليات الحساسة ونظام صلاحيات لحماية لوحة الإدارة.",
+      challenges:
+        "بناء خوارزمية تسعير مرنة تدعم مساحات وتكرارات متعددة للخدمات، وضبط نظام العمولات لمنع الازدواجية واحتساب التارجت بدقة عند تحديث حالات الحجوزات المتزامنة.",
+      lessonsLearned:
+        "فصل منطق حساب التكلفة والعمولات في خدمات مستقلة واستخدام المعاملات البنكية (Database Transactions) ضمن Prisma يضمن دقة الحسابات المالية ويمنع أي تضارب.",
+    },
+  },
+  {
     slug: "erp-lite",
     title: "ERP Lite",
     type: "Full Stack",
@@ -597,6 +692,7 @@ export function getLocalizedProject(project: Project, locale: "en" | "ar") {
 }
 
 const KNOWN_PROJECT_SLUGS = new Set([
+  "star",
   "erp-lite",
   "clinic-cms",
   "premium-ecommerce-store",
