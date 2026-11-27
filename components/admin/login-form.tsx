@@ -61,22 +61,27 @@ export function AdminLoginForm() {
             onChange={(e) => setEmail(e.target.value)}
             className="h-11 rounded-xl border border-border bg-surface px-4 text-sm text-foreground outline-none transition-colors focus:border-accent"
           />
-          <div className="relative">
+          <div className="relative" dir="ltr">
             <input
               type={showPassword ? "text" : "password"}
               required
               placeholder="Password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="h-11 w-full rounded-xl border border-border bg-surface px-4 pr-11 text-sm text-foreground outline-none transition-colors focus:border-accent"
+              className="h-11 w-full rounded-xl border border-border bg-surface px-4 pr-11 text-sm text-foreground outline-none transition-colors focus:border-accent [&::-ms-reveal]:hidden [&::-ms-clear]:hidden"
             />
             <button
               type="button"
-              onClick={() => setShowPassword(!showPassword)}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-muted hover:text-foreground transition-colors p-1"
+              onClick={() => setShowPassword((prev) => !prev)}
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center justify-center size-8 rounded-lg text-muted-foreground hover:text-foreground hover:bg-surface-elevated/80 transition-all cursor-pointer z-10"
               aria-label={showPassword ? "Hide password" : "Show password"}
+              title={showPassword ? "Hide password" : "Show password"}
             >
-              {showPassword ? <EyeOff className="size-4" /> : <Eye className="size-4" />}
+              {showPassword ? (
+                <EyeOff className="size-4.5 text-accent" />
+              ) : (
+                <Eye className="size-4.5" />
+              )}
             </button>
           </div>
           {error && (

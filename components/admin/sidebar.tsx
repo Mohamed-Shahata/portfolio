@@ -69,7 +69,7 @@ export function AdminSidebar({
         <div className="flex items-center justify-between px-5 py-6">
           <div>
             <span className="text-sm font-semibold tracking-tight">
-              Mohamed <span className="gradient-text">Shehata</span>
+              Dev<span className="gradient-text">Core</span>
             </span>
             <p className="mt-0.5 text-xs text-muted-foreground">
               Admin Dashboard

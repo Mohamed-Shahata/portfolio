@@ -100,7 +100,7 @@ export default function AboutPage() {
                 {t.contact.emailMe}
               </Link>
               <a
-                href={content?.resumeUrl || "/Mohamed-Shehata-CV.pdf"}
+                href={content?.resumeUrl || "/DevCore-CV.pdf"}
                 download
                 target="_blank"
                 rel="noopener noreferrer"

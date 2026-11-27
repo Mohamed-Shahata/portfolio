@@ -501,7 +501,7 @@ export const translations = {
       eyebrow: "About Me",
       title: "The developer behind the work",
       intro:
-        "I'm Mohamed Shehata, a full-stack developer focused on building production-grade business systems — ERPs, clinic platforms, and e-commerce stores — with clean architecture and bilingual, RTL-ready interfaces.",
+        "I'm DevCore, a full-stack developer focused on building production-grade business systems — ERPs, clinic platforms, and e-commerce stores — with clean architecture and bilingual, RTL-ready interfaces.",
       journeyTitle: "My Journey",
       journey: [
         {
@@ -1000,7 +1000,7 @@ export const translations = {
       eyebrow: "نبذة عني",
       title: "المطور اللي وراء الشغل ده",
       intro:
-        "أنا محمد شحاتة، مطور فُل ستاك بركز على بناء أنظمة أعمال بمستوى إنتاجي — ERPs، منصات عيادات، ومتاجر إلكترونية — بمعمارية نظيفة وواجهات ثنائية اللغة جاهزة لـ RTL.",
+        "أنا DevCore، مطور فُل ستاك بركز على بناء أنظمة أعمال بمستوى إنتاجي — ERPs، منصات عيادات، ومتاجر إلكترونية — بمعمارية نظيفة وواجهات ثنائية اللغة جاهزة لـ RTL.",
       journeyTitle: "رحلتي",
       journey: [
         {

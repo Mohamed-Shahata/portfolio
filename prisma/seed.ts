@@ -140,7 +140,7 @@ async function main() {
       name: "Ahmed Nabil",
       role: "Founder, Nabil Trading Co.",
       quote:
-        "Mohamed delivered our ERP system ahead of schedule and handled every edge case we threw at him. Communication was clear throughout.",
+        "DevCore delivered our ERP system ahead of schedule and handled every edge case we threw at him. Communication was clear throughout.",
       rating: 5,
       order: 0,
     },
@@ -156,7 +156,7 @@ async function main() {
       name: "Youssef Adel",
       role: "CTO, RetailStack",
       quote:
-        "Solid backend architecture and clean code. Mohamed clearly thinks about maintainability, not just getting features shipped.",
+        "Solid backend architecture and clean code. DevCore clearly thinks about maintainability, not just getting features shipped.",
       rating: 4,
       order: 2,
     },
@@ -193,9 +193,9 @@ async function main() {
     create: {
       id: "singleton",
       intro:
-        "I'm Mohamed Shehata, a full-stack developer focused on building production-grade business systems — ERPs, clinic platforms, and e-commerce stores — with clean architecture and bilingual, RTL-ready interfaces.",
+        "I'm DevCore, a full-stack developer focused on building production-grade business systems — ERPs, clinic platforms, and e-commerce stores — with clean architecture and bilingual, RTL-ready interfaces.",
       introAr:
-        "أنا محمد شحاتة، مطور فُل ستاك بركز على بناء أنظمة أعمال بمستوى إنتاجي — ERPs، منصات عيادات، ومتاجر إلكترونية — بمعمارية نظيفة وواجهات ثنائية اللغة جاهزة لـ RTL.",
+        "أنا DevCore، مطور فُل ستاك بركز على بناء أنظمة أعمال بمستوى إنتاجي — ERPs، منصات عيادات، ومتاجر إلكترونية — بمعمارية نظيفة وواجهات ثنائية اللغة جاهزة لـ RTL.",
       approach:
         "I favor strict layered architecture, typed contracts end-to-end, and building only what's actually required — no over-engineering, no wasted effort.",
       approachAr:

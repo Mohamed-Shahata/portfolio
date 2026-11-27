@@ -33,7 +33,7 @@ export function AdminShell({
               <Menu className="size-5" />
             </button>
             <span className="text-sm font-semibold tracking-tight">
-              Mohamed <span className="gradient-text">Shehata</span>
+              Dev<span className="gradient-text">Core</span>
             </span>
           </div>
 

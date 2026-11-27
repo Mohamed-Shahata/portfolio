@@ -48,7 +48,7 @@ export function Navbar() {
         className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6"
       >
         <Link href="/" className="text-sm font-semibold tracking-tight">
-          Mohamed<span className="gradient-text"> Shehata</span>
+          Dev<span className="gradient-text">Core</span>
         </Link>
 
         {availability && (

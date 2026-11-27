@@ -1,4 +1,4 @@
-# Mohamed Shehata — Portfolio
+# DevCore — Portfolio
 
 Personal developer portfolio built with Next.js 16 (App Router) and React 19. Showcases full-stack and backend projects with a bilingual, RTL-ready interface.
 

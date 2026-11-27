@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
 
 const SITE_URL = "https://devcore.dev";
 const SITE_TITLE =
-  "Mohamed Shehata | Full Stack Software Agency-Grade Development";
+  "DevCore | Full Stack Software Agency-Grade Development";
 const SITE_DESCRIPTION =
   "I design and develop modern web applications, SaaS platforms, business systems, APIs, and desktop solutions that help businesses grow.";
 
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s | Mohamed Shehata",
+    template: "%s | DevCore",
   },
   description: SITE_DESCRIPTION,
   keywords: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    siteName: "Mohamed Shehata",
+    siteName: "DevCore",
   },
   twitter: {
     card: "summary_large_image",

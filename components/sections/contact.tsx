@@ -123,7 +123,7 @@ export function Contact() {
             {t.contact.emailMe}
           </a>
           <a
-            href={resumeUrl || "/Mohamed-Shehata-CV.pdf"}
+            href={resumeUrl || "/DevCore-CV.pdf"}
             download
             target="_blank"
             rel="noopener noreferrer"

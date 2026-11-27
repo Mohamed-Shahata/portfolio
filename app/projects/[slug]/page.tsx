@@ -22,7 +22,7 @@ export async function generateMetadata({
   const project = await getProjectBySlugDb(slug);
   if (!project) return {};
   return {
-    title: `${project.title} | Mohamed Shehata`,
+    title: `${project.title} | DevCore`,
     description: project.tagline,
   };
 }
