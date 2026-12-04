@@ -8,10 +8,13 @@ export function FAQSection() {
   const { t } = useLocale();
 
   return (
-    <section id="faq" className="relative px-6 py-24 sm:py-32">
+    <section
+      id="faq"
+      className="relative scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24"
+    >
       <div className="mx-auto max-w-6xl">
         <SectionTitle eyebrow={t.faq.eyebrow} title={t.faq.title} />
-        <div className="mt-16">
+        <div className="mt-10 sm:mt-14">
           <FAQ items={[...t.faq.items]} />
         </div>
       </div>

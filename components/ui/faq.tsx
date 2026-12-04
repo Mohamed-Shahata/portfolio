@@ -28,7 +28,7 @@ export function FAQ({ items }: FAQProps) {
           >
             <button
               onClick={() => setOpenIndex(isOpen ? null : i)}
-              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-start"
               aria-expanded={isOpen}
             >
               <span className="text-sm font-medium text-foreground">

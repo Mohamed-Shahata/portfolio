@@ -4,546 +4,297 @@ export const translations = {
   en: {
     nav: {
       links: [
-        { label: "Work", href: "#what-i-build" },
-        { label: "Process", href: "#process" },
+        { label: "Services", href: "#services" },
         { label: "Projects", href: "#projects" },
-        { label: "Stack", href: "#tech-stack" },
+        { label: "Packages", href: "#packages" },
+        { label: "Process", href: "#process" },
         { label: "FAQ", href: "#faq" },
       ],
       pages: [
         { label: "About", href: "/about" },
-        { label: "Uses", href: "/uses" },
         { label: "Blog", href: "/blog" },
       ],
-      contact: "Contact Me",
+      contact: "WhatsApp Us",
     },
     availability: {
-      available: "Available for work",
+      available: "Available for new brands",
       busy: "Currently booked",
       availableFrom: "Available from {date}",
     },
     hero: {
-      badge: "Available for new projects",
-      titleLine1: "I Build Fast, Secure &",
-      titleGradient: "Scalable Business Systems.",
+      badge: "Built for Growing Brands",
+      titleLine1: "A Sleek Website for Your Brand",
+      titleGradient: "Showcase Products & Get WhatsApp Orders.",
       description:
-        "I design and develop modern web applications, SaaS platforms, business systems, APIs, and desktop solutions that help businesses grow.",
-      ctaPrimary: "Explore My Work",
-      ctaSecondary: "Contact Me",
+        "Let your customers browse your products easily on mobile and send ready orders straight to your WhatsApp — with a simple dashboard you manage yourself.",
+      ctaWhatsapp: "Chat on WhatsApp",
+      whatsappMessage:
+        "Hi, I'd like to ask about building a website for my brand.",
+      ctaPackages: "View Packages",
     },
-    whatIBuild: {
-      eyebrow: "What I Build",
-      title: "Systems built for real businesses",
+    services: {
+      eyebrow: "Services",
+      title: "Everything your brand needs to sell online",
       description:
-        "From internal tools to full-scale platforms, I build the software that runs your operations.",
+        "Clear, practical solutions made for small brands — without complexity.",
       items: [
         {
-          title: "ERP Systems",
-          desc: "End-to-end resource planning tailored to how your business actually runs.",
+          title: "Product Showcase with WhatsApp Orders",
+          desc: "A clean mobile-friendly catalog where customers view photos, prices, and categories, and send ready orders directly to your WhatsApp.",
         },
         {
-          title: "CRM Systems",
-          desc: "Track leads, deals, and customer relationships in one place.",
+          title: "Admin Dashboard",
+          desc: "An easy control panel you can open from your phone or laptop to add products, update prices, upload photos, and manage offers yourself.",
         },
         {
-          title: "POS Systems",
-          desc: "Fast, reliable point-of-sale for retail and restaurants.",
-        },
-        {
-          title: "Inventory Management",
-          desc: "Real-time stock tracking, movements, and low-stock alerts.",
-        },
-        {
-          title: "HR Systems",
-          desc: "Employee records, attendance, payroll, and performance.",
-        },
-        {
-          title: "Admin Dashboards",
-          desc: "Clean, data-rich dashboards to control every part of your business.",
-        },
-        {
-          title: "SaaS Platforms",
-          desc: "Multi-tenant products built to scale from day one.",
-        },
-        {
-          title: "Booking Systems",
-          desc: "Appointment and reservation flows with zero double-booking.",
-        },
-        {
-          title: "E-commerce Platforms",
-          desc: "Storefronts that convert, backed by solid architecture.",
-        },
-        {
-          title: "Offline Desktop Apps",
-          desc: "Full-featured apps that work with zero internet dependency.",
-        },
-        {
-          title: "REST APIs",
-          desc: "Well-documented, versioned APIs built for integrations.",
-        },
-        {
-          title: "Authentication Systems",
-          desc: "Secure JWT/session auth with RBAC and refresh rotation.",
-        },
-        {
-          title: "Payment Integrations",
-          desc: "Stripe, Paymob, and local gateways wired in safely.",
-        },
-        {
-          title: "Analytics Dashboards",
-          desc: "Turn raw data into decisions with clear visualizations.",
-        },
-        {
-          title: "AI Integrations",
-          desc: "Practical AI features that solve real business problems.",
+          title: "Custom Systems",
+          desc: "If your business needs a tailored workflow — like bookings, order tracking, inventory, or clinic management — we build it to fit how you work.",
         },
       ],
-    },
-    whyWorkWithMe: {
-      eyebrow: "Why Work With Me",
-      title: "Every project, built to the same standard",
-      description:
-        "Quality isn't a phase at the end — it's part of how every line of code gets written.",
-      items: [
-        {
-          title: "Secure Code",
-          desc: "Security-first practices baked into every layer.",
-        },
-        {
-          title: "Scalable Architecture",
-          desc: "Built to grow with your business, not against it.",
-        },
-        {
-          title: "Responsive UI",
-          desc: "Flawless on desktop, tablet, and mobile.",
-        },
-        {
-          title: "Fast Performance",
-          desc: "Optimized for speed from the first load.",
-        },
-        {
-          title: "Clean Code",
-          desc: "Readable, consistent, and easy to hand off.",
-        },
-        {
-          title: "Maintainable Projects",
-          desc: "Structured so future changes stay simple.",
-        },
-        {
-          title: "API Development",
-          desc: "Reliable APIs designed for integration.",
-        },
-        {
-          title: "Offline Solutions",
-          desc: "Software that keeps working without internet.",
-        },
-        {
-          title: "Documentation",
-          desc: "Clear docs so your team is never blocked.",
-        },
-        {
-          title: "Deployment Support",
-          desc: "From server setup to going live, handled.",
-        },
-        {
-          title: "Modern Technologies",
-          desc: "Current, production-proven tech stacks.",
-        },
-        {
-          title: "Long-Term Maintainability",
-          desc: "Code that stays healthy years after launch.",
-        },
-      ],
-    },
-    process: {
-      eyebrow: "Development Process",
-      title: "A clear, predictable process",
-      description:
-        "No surprises. Every project follows the same proven path from idea to launch.",
-      steps: [
-        {
-          title: "Discovery",
-          description:
-            "Understanding your business, goals, and technical requirements.",
-        },
-        {
-          title: "Planning",
-          description:
-            "Breaking the project into a clear roadmap and milestones.",
-        },
-        {
-          title: "Wireframing",
-          description:
-            "Structuring layouts and user flows before any visual design.",
-        },
-        {
-          title: "UI Design",
-          description:
-            "Designing a clean, on-brand interface for every screen.",
-        },
-        {
-          title: "Development",
-          description:
-            "Building the system with clean, scalable, type-safe code.",
-        },
-        {
-          title: "Testing",
-          description:
-            "Manual and automated testing across features and edge cases.",
-        },
-        {
-          title: "Deployment",
-          description:
-            "Shipping to production with proper CI/CD and monitoring.",
-        },
-        {
-          title: "Support",
-          description: "Ongoing maintenance, bug fixes, and feature updates.",
-        },
-      ],
-    },
-    architecture: {
-      eyebrow: "Architecture",
-      title: "Built on proven, production-grade patterns",
-      description:
-        "Every system I build follows the same reliable architecture principles.",
-      diagrams: ["Application Stack", "Authentication Flow", "Deployment Flow"],
     },
     featuredProjects: {
-      eyebrow: "Featured Projects",
-      title: "Real systems, built end-to-end",
+      eyebrow: "Projects",
+      title: "Real examples of our work",
       description:
-        "A mix of full-stack platforms and backend-only APIs — each one solving a real operational problem.",
+        "Starting with the WhatsApp store, plus other practical systems built for real businesses.",
+      problemLabel: "The Problem",
+      solutionLabel: "The Solution",
+      featuresLabel: "Key Features",
+      liveDemo: "Live Preview",
+      viewDetails: "View Full Photos & Details",
+      whatsappOrder: "Ask for Something Similar",
     },
     projectDetail: {
       backToProjects: "Back to Projects",
-      heroImage: "Hero Image",
       overview: "Overview",
-      problem: "Problem",
-      solution: "Solution",
+      problem: "The Problem",
+      solution: "The Solution",
       features: "Features",
-      techStack: "Tech Stack",
-      architecture: "Architecture",
-      challenges: "Challenges",
-      lessonsLearned: "Lessons Learned",
-      results: "Results & Impact",
-      gallery: "Gallery",
+      gallery: "Photos",
       screenshot: "Screenshot",
       videoWalkthrough: "Video Walkthrough",
-      videoComingSoon: "Video coming soon",
-      relatedProjects: "Related Projects",
-      github: "GitHub",
-      frontendRepo: "Frontend Repo",
-      backendRepo: "Backend Repo",
-      liveDemo: "Live Demo",
+      relatedProjects: "Other Projects",
+      liveDemo: "Live Preview",
+      orderSimilar: "Request Similar on WhatsApp",
+      orderSimilarMessage: "Hi, I saw the project \"{title}\" and want something similar.",
     },
-    techStack: {
-      eyebrow: "Technology Stack",
-      title: "Modern tools, used deliberately",
+    packages: {
+      eyebrow: "Packages",
+      title: "Clear packages to fit your stage",
       description:
-        "Every technology is chosen for reliability and long-term maintainability, not hype.",
-      categories: [
-        "Frontend",
-        "Backend",
-        "Database",
-        "Authentication",
-        "Cloud",
-        "DevOps",
-        "Desktop",
-        "Security",
-        "Testing",
-      ],
-    },
-    uses: {
-      eyebrow: "My Setup",
-      title: "What I actually use, day to day",
-      description:
-        "The editor, tools, and workflow behind every project on this site.",
-      backToHome: "Back to Home",
-      currentlyTitle: "Right now",
-      currentlyItems: [
-        "Building an AI-powered security audit SaaS (NestJS + Next.js + a standalone scanner service)",
-        "Leveling up in NestJS architecture and system design",
-        "Studying Red Team / offensive security fundamentals",
-      ],
-      groups: [
+        "Pick the package that suits your brand right now, and message us on WhatsApp to get started.",
+      cta: "Order on WhatsApp",
+      recommendedBadge: "Best for Brands",
+      items: [
         {
-          title: "Editor & Terminal",
-          items: ["VS Code", "Windows Terminal", "GitHub Copilot", "Warp"],
-        },
-        {
-          title: "Languages & Frameworks",
-          items: [
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Node.js",
-            "Express",
-            "Laravel",
+          id: "starter",
+          name: "Starter",
+          price: "2,500 EGP",
+          description: "Everything you need to start showcasing products and taking orders.",
+          features: [
+            "Product showcase",
+            "WhatsApp ordering",
+            "Admin dashboard",
+            "Free link (without custom domain)",
+            "1 month maintenance",
           ],
+          whatsappMessage: "Hi, I'd like to get the Starter package (2,500 EGP).",
+          featured: false,
         },
         {
-          title: "Database & ORM",
-          items: ["PostgreSQL", "Prisma", "Redis", "MongoDB"],
+          id: "brand",
+          name: "Brand",
+          price: "4,500 EGP",
+          description: "Look fully professional with your own brand domain name.",
+          features: [
+            "Everything in Starter",
+            "Connect your own custom domain",
+            "2 months maintenance",
+          ],
+          whatsappMessage: "Hi, I'd like to get the Brand package (4,500 EGP).",
+          featured: true,
         },
         {
-          title: "DevOps & Hosting",
-          items: ["Vercel", "Docker", "GitHub Actions", "Nginx"],
-        },
-        {
-          title: "Design & Productivity",
-          items: ["Figma", "Notion", "Linear", "Postman"],
+          id: "business",
+          name: "Business",
+          price: "From 12,000 EGP",
+          description: "A tailored system built around your exact operations.",
+          features: [
+            "Custom system on VPS",
+            "3 months maintenance",
+          ],
+          whatsappMessage: "Hi, I'd like to ask about the Business package (From 12,000 EGP).",
+          featured: false,
         },
       ],
+      note: "Maintenance means fixing system bugs for free and does not include new additions. Custom domains, paid hosting, and their renewals are covered by the client.",
     },
-    clientDeliverables: {
-      eyebrow: "What You'll Receive",
-      title: "Everything you need to own your system",
-      description:
-        "No black boxes. You get full ownership, documentation, and support after launch.",
-      items: [
+    process: {
+      eyebrow: "How We Work",
+      title: "4 simple steps from idea to launch",
+      description: "Clear communication and simple steps without complications.",
+      steps: [
         {
-          title: "Source Code",
-          desc: "Full, clean codebase — yours to keep and extend.",
+          title: "Agree",
+          description:
+            "We chat on WhatsApp, understand your products and goals, and agree on the right package.",
         },
         {
-          title: "Documentation",
-          desc: "Clear technical documentation for every module.",
+          title: "Design",
+          description:
+            "We prepare the look and colors so your website fits your brand and feels great on mobile.",
         },
         {
-          title: "Database Design",
-          desc: "ERD and schema documentation included.",
+          title: "Build",
+          description:
+            "We build the website, dashboard, and WhatsApp order flow, and test everything carefully.",
         },
         {
-          title: "API Documentation",
-          desc: "Endpoints, payloads, and auth documented.",
-        },
-        {
-          title: "Deployment",
-          desc: "Your system deployed and running in production.",
-        },
-        {
-          title: "Installation Guide",
-          desc: "Step-by-step setup for local or server environments.",
-        },
-        {
-          title: "Maintenance Guide",
-          desc: "How to keep the system healthy long-term.",
-        },
-        {
-          title: "30 Days Support",
-          desc: "Post-launch support included, no extra charge.",
-        },
-        {
-          title: "Training Session",
-          desc: "A walkthrough session for you or your team.",
-        },
-        {
-          title: "Bug Fixes",
-          desc: "Any issues found post-launch get fixed promptly.",
+          title: "Deliver",
+          description:
+            "We hand over your live website and show you how to add products and manage orders easily.",
         },
       ],
-    },
-    solutionsByIndustry: {
-      eyebrow: "Solutions By Domain",
-      title: "Real systems, built for real domains",
-      description:
-        "Every project below reflects hands-on experience — not a generic industry list.",
-      items: [
-        {
-          title: "Retail & Wholesale",
-          desc: "Suppliers, purchase/sales orders, and multi-branch inventory tracking.",
-        },
-        {
-          title: "Education & E-Learning",
-          desc: "Course creation, enrollment, and student progress tracking.",
-        },
-        {
-          title: "Professional Services",
-          desc: "Expert discovery, multi-step booking, and payment processing.",
-        },
-        {
-          title: "Recruitment & Job Platforms",
-          desc: "Job listings, profiles, and high-concurrency feed performance.",
-        },
-        {
-          title: "Events & Competitions",
-          desc: "Team registration, GitHub-based submissions, and live admin scoring.",
-        },
-      ],
-    },
-    interactiveDemo: {
-      eyebrow: "Interactive Demos",
-      title: "See it before you commit to it",
-      description:
-        "Live, click-through demos of real system modules — not static screenshots.",
-      openDemo: "Open Demo",
-      items: [
-        {
-          title: "ERP Demo",
-          desc: "Purchasing, sales, and inventory in one workspace.",
-        },
-        {
-          title: "CRM Demo",
-          desc: "Pipeline, leads, and customer activity tracking.",
-        },
-        {
-          title: "POS Demo",
-          desc: "Fast checkout flow built for retail and restaurants.",
-        },
-        {
-          title: "Admin Dashboard Demo",
-          desc: "Real-time metrics and system-wide controls.",
-        },
-        {
-          title: "Inventory Demo",
-          desc: "Stock levels, movements, and low-stock alerts.",
-        },
-      ],
-    },
-    statistics: {
-      items: [
-        { label: "Projects Shipped" },
-        { label: "Years Experience" },
-        { label: "Production Deployments" },
-        { label: "Technologies Used" },
-        { label: "Concurrent Users Handled" },
-      ],
-    },
-    testimonials: {
-      eyebrow: "Testimonials",
-      title: "What clients say",
-      description:
-        "Placeholder testimonials — structured and ready for real client feedback.",
     },
     faq: {
       eyebrow: "FAQ",
-      title: "Common questions, answered",
+      title: "Common questions",
       items: [
         {
-          question: "How long does a project take?",
+          question: "How does ordering on WhatsApp work?",
           answer:
-            "Most systems take 3–8 weeks depending on scope, from a simple admin dashboard to a full ERP. You'll get a clear timeline after the discovery phase.",
+            "Your customer browses your products, picks what they want, enters their name and address, and clicks Order. A neat, ready message with all items and prices opens directly in your WhatsApp.",
         },
         {
-          question: "Can the system work offline?",
+          question: "Can I add or edit products myself?",
           answer:
-            "Yes. I build offline-first desktop applications and can design systems that keep working with limited or no internet connectivity.",
+            "Yes. Every store comes with an easy dashboard you can open from your phone or computer to add products, change prices, hide out-of-stock items, or add discounts anytime.",
         },
         {
-          question: "Can it be customized?",
+          question: "What is the difference between Starter and Brand packages?",
           answer:
-            "Every system is built specifically around your workflow — nothing is a rigid template. Features, roles, and flows are tailored to how your business actually operates.",
+            "Both give you the same product showcase, WhatsApp ordering, and dashboard. Starter uses a free link, while Brand connects your own custom domain name (like yourbrand.com) and includes 2 months of maintenance.",
         },
         {
-          question: "Do you provide support?",
+          question: "What does maintenance cover?",
           answer:
-            "Yes, every project includes 30 days of post-launch support, with ongoing maintenance available afterward.",
+            "Maintenance means fixing any system bugs for free during the package period. Adding new features later is agreed on separately, and domain or paid hosting fees and renewals are covered by the client.",
         },
         {
-          question: "Can you deploy it?",
+          question: "Does the website work well on mobile phones?",
           answer:
-            "Yes. I handle full deployment — server setup, CI/CD, domains, and monitoring — so the system is live and stable from day one.",
-        },
-        {
-          question: "Can I request future updates?",
-          answer:
-            "Absolutely. Since you receive full source code and documentation, updates can be requested anytime, whether by me or your own team.",
+            "Yes, mobile experience comes first — since most brand customers open your link from Instagram, TikTok, or Facebook on their phones.",
         },
       ],
     },
     contact: {
-      eyebrow: "Get In Touch",
-      title: "Let's Build Something Great Together.",
+      eyebrow: "Contact",
+      title: "Ready to launch your brand's website?",
       description:
-        "Have a project in mind? Tell me what you're building and I'll get back to you within 24 hours.",
-      badge: "Available for new projects",
-      emailMe: "Email Me",
-      downloadCv: "Download CV",
+        "Message us on WhatsApp and tell us about your brand — we'll reply quickly and help you choose the right package.",
+      badge: "Available for new brands",
+      whatsappBtn: "Message on WhatsApp",
+      whatsappMessage:
+        "Hi, I want to ask about creating a website for my brand.",
+      emailMe: "Send Email",
       bookCall: "Book a Call",
-      locationLabel: "El Beheira, Egypt — Available Remotely",
+      locationLabel: "Egypt — Available Online Everywhere",
       form: {
-        title: "Or send a message directly",
+        title: "Or leave us a message here",
         name: "Your Name",
         email: "Your Email",
-        message: "Tell me about your project",
+        message: "Tell us briefly about your brand or what you need",
         send: "Send Message",
         sending: "Sending...",
-        success:
-          "Thanks! Your message has been sent — I'll reply within 24 hours.",
-        error: "Something went wrong. Please try again or email me directly.",
+        success: "Thanks! Your message has been sent — we'll get back to you soon.",
+        error: "Something went wrong. Please try again or message us on WhatsApp.",
       },
       booking: {
         title: "Book a Call",
-        description: "Pick a time and I'll confirm by email.",
+        description: "Pick a time and we'll confirm by email.",
         name: "Your Name",
         email: "Your Email",
         topic: "What do you want to discuss?",
         date: "Date",
         time: "Time",
-        notes: "Anything I should know? (optional)",
+        notes: "Any extra details? (optional)",
         submit: "Confirm Booking",
         submitting: "Booking...",
-        success: "Booked! I'll see you then — a confirmation was recorded.",
+        success: "Booked! We'll see you then.",
         error: "Something went wrong. Please try again.",
         close: "Close",
       },
     },
     footer: {
       tagline:
-        "Building fast, secure & scalable business systems for companies that need software they can trust.",
+        "Sleek product showcase websites with WhatsApp ordering and easy dashboards for small brands.",
       quickLinks: "Quick Links",
       connect: "Connect",
       rights: "All rights reserved.",
       backToTop: "Back to top",
     },
     about: {
-      eyebrow: "About Me",
-      title: "The developer behind the work",
+      eyebrow: "About",
+      title: "Simple websites & systems built for real brands",
       intro:
-        "I'm DevCore, a full-stack developer focused on building production-grade business systems — ERPs, clinic platforms, and e-commerce stores — with clean architecture and bilingual, RTL-ready interfaces.",
-      journeyTitle: "My Journey",
+        "At DevCore, we help small and growing brands look professional online with sleek product websites, direct WhatsApp ordering, and easy dashboards you can manage yourself.",
+      journeyTitle: "What We Focus On",
       journey: [
         {
-          title: "Backend Foundations",
+          title: "Mobile-First Experience",
           description:
-            "Started building REST APIs with Node.js and NestJS, focusing on clean, modular architecture and database design with PostgreSQL and MongoDB.",
+            "Most of your customers browse from their phones via Instagram, TikTok, or Facebook — so every page is designed for mobile speed and clarity first.",
         },
         {
-          title: "Full-Stack Systems",
+          title: "Easy Self-Management",
           description:
-            "Expanded into full-stack delivery with Next.js and React, shipping bilingual ERP and e-commerce platforms end-to-end for real businesses.",
+            "You never have to wait for someone just to change a price or add a new item. Everything is editable from a clear dashboard.",
         },
         {
-          title: "Production-Grade Practices",
+          title: "Direct WhatsApp Sales",
           description:
-            "Adopted defense-in-depth security, caching strategies, and transaction-safe operations as standard practice across every project.",
+            "No complicated checkout steps that make customers leave. Orders arrive formatted and clear straight on your WhatsApp.",
         },
       ],
-      approachTitle: "How I Work",
+      approachTitle: "Our Promise",
       approach:
-        "I favor strict layered architecture, typed contracts end-to-end, and building only what's actually required — no over-engineering, no wasted effort.",
-      ctaTitle: "Let's work together",
-      ctaDescription:
-        "Have a system you need built or fixed? I'd love to hear about it.",
-      downloadResume: "Download Resume",
+        "Clear pricing, honest scope, and a clean design that represents your brand properly.",
+      ctaTitle: "Want to build your brand's website?",
+      ctaDescription: "Message us on WhatsApp and let's talk about your products.",
+      downloadResume: "Download Profile",
+    },
+    uses: {
+      eyebrow: "Setup",
+      title: "Tools behind the work",
+      description: "The tools and workflow used to build projects cleanly.",
+      backToHome: "Back to Home",
+      currentlyTitle: "Focus",
+      currentlyItems: [
+        "Building sleek product showcase stores with WhatsApp ordering",
+        "Designing mobile-first dashboards for small brand owners",
+      ],
+      groups: [
+        {
+          title: "Design & Productivity",
+          items: ["Figma", "Notion", "Linear"],
+        },
+      ],
     },
     blog: {
-      eyebrow: "Writing",
-      title: "Notes on building software",
+      eyebrow: "Notes",
+      title: "Tips for brand owners",
       description:
-        "Thoughts on architecture, performance, and shipping bilingual products — new posts coming soon.",
-      emptyTitle: "No posts yet",
-      emptyDescription:
-        "I'm working on the first articles. Check back soon or follow along on LinkedIn.",
+        "Practical notes on presenting your products online and turning visitors into WhatsApp orders.",
+      emptyTitle: "No articles yet",
+      emptyDescription: "New articles are coming soon.",
       readMore: "Read more",
       backToBlog: "Back to Blog",
       newsletter: {
-        title: "Get new posts by email",
-        description: "No spam — just a note when a new article goes up.",
+        title: "Get new articles by email",
+        description: "No spam — just helpful updates.",
         placeholder: "you@example.com",
         subscribe: "Subscribe",
-        success: "You're subscribed — thanks!",
+        success: "Subscribed — thanks!",
         error: "Something went wrong. Try again.",
       },
     },
@@ -551,497 +302,296 @@ export const translations = {
   ar: {
     nav: {
       links: [
-        { label: "شغلي", href: "#what-i-build" },
-        { label: "خطوات العمل", href: "#process" },
+        { label: "الخدمات", href: "#services" },
         { label: "المشاريع", href: "#projects" },
-        { label: "التقنيات", href: "#tech-stack" },
-        { label: "الأسئلة الشائعة", href: "#faq" },
+        { label: "الباقات", href: "#packages" },
+        { label: "خطوات العمل", href: "#process" },
+        { label: "الأسئلة", href: "#faq" },
       ],
       pages: [
-        { label: "نبذة عني", href: "/about" },
-        { label: "أدواتي", href: "/uses" },
-        { label: "المدونة", href: "/blog" },
+        { label: "عنّا", href: "/about" },
+        { label: "المقالات", href: "/blog" },
       ],
-      contact: "تواصل معايا",
+      contact: "كلمنا واتساب",
     },
     availability: {
-      available: "متاح للعمل",
-      busy: "محجوز حاليًا",
-      availableFrom: "متاح ابتداءً من {date}",
+      available: "متاحين لاستقبال براندات جديدة",
+      busy: "محجوز حالياً",
+      availableFrom: "متاح من {date}",
     },
     hero: {
-      badge: "متاح لمشاريع جديدة",
-      titleLine1: "بابني أنظمة أعمال",
-      titleGradient: "سريعة، آمنة، وقابلة للتوسع.",
+      badge: "مصمم لأصحاب البراندات الصغيرة",
+      titleLine1: "موقع شيك لبراندك يعرض منتجاتك",
+      titleGradient: "ويستقبل الطلبات على واتساب",
       description:
-        "بصمم وأطور تطبيقات ويب حديثة، منصات SaaS، أنظمة إدارة أعمال، APIs، وحلول ديسكتوب تساعد شركتك على النمو.",
-      ctaPrimary: "شوف شغلي",
-      ctaSecondary: "تواصل معايا",
+        "خلي عملاءك يتفرجوا على منتجاتك بسهولة من الموبايل ويبعتولك الطلب جاهز على واتساب بضغطة واحدة — ومعاك لوحة تحكم تدير منها منتجاتك وأسعارك بنفسك.",
+      ctaWhatsapp: "تواصل على واتساب",
+      whatsappMessage:
+        "أهلاً، حابب أستفسر عن عمل موقع لبراند يعرض المنتجات ويستقبل الطلبات على واتساب.",
+      ctaPackages: "شوف الباقات",
     },
-    whatIBuild: {
-      eyebrow: "اللي بابنيه",
-      title: "أنظمة مبنية لشركات حقيقية",
-      description:
-        "من أدوات داخلية لمنصات متكاملة، بابني السوفتوير اللي بيشغّل عمليات شركتك.",
+    services: {
+      eyebrow: "الخدمات",
+      title: "كل اللي براندك محتاجه عشان يبيع أونلاين",
+      description: "حلول بسيطة وواضحة لأصحاب البراندات — من غير أي تعقيد.",
       items: [
         {
-          title: "أنظمة ERP",
-          desc: "تخطيط موارد متكامل مصمم على مقاس شغل شركتك فعليًا.",
+          title: "موقع عرض منتجات بطلب واتساب",
+          desc: "موقع شيك ومرتب على الموبايل يعرض منتجاتك بالصور والأسعار والأقسام، والعميل يختار طلباته ويبعتها جاهزة على واتساب بضغطة زر.",
         },
         {
-          title: "أنظمة CRM",
-          desc: "تتبع العملاء المحتملين والصفقات وعلاقات العملاء في مكان واحد.",
+          title: "لوحة تحكم",
+          desc: "لوحة تحكم سهلة تفتحها من الموبايل أو اللابتوب تضيف منها منتجات جديدة، تعدّل الأسعار، ترفع الصور، وتعمل خصومات في ثواني بنفسك.",
         },
         {
-          title: "أنظمة نقاط بيع (POS)",
-          desc: "نقطة بيع سريعة وموثوقة للمحلات والمطاعم.",
-        },
-        {
-          title: "إدارة المخزون",
-          desc: "متابعة المخزون لحظيًا، الحركات، وتنبيهات نقص المخزون.",
-        },
-        {
-          title: "أنظمة الموارد البشرية",
-          desc: "سجلات الموظفين، الحضور، الرواتب، وتقييم الأداء.",
-        },
-        {
-          title: "لوحات تحكم إدارية",
-          desc: "لوحات تحكم واضحة وغنية بالبيانات للتحكم في كل جزء من شركتك.",
-        },
-        {
-          title: "منصات SaaS",
-          desc: "منتجات متعددة المستأجرين مبنية للتوسع من أول يوم.",
-        },
-        {
-          title: "أنظمة حجز",
-          desc: "تدفقات حجز مواعيد بدون أي تعارض في الحجز.",
-        },
-        {
-          title: "منصات تجارة إلكترونية",
-          desc: "متاجر مصممة للتحويل، مبنية على بنية تقنية قوية.",
-        },
-        {
-          title: "تطبيقات ديسكتوب أوفلاين",
-          desc: "تطبيقات متكاملة تشتغل من غير أي اعتماد على الإنترنت.",
-        },
-        {
-          title: "REST APIs",
-          desc: "APIs موثقة وبإصدارات واضحة، مبنية للتكامل مع أنظمة تانية.",
-        },
-        {
-          title: "أنظمة مصادقة",
-          desc: "مصادقة JWT/Session آمنة مع RBAC وتدوير التوكنات.",
-        },
-        {
-          title: "تكامل بوابات دفع",
-          desc: "Stripe وPaymob وبوابات الدفع المحلية متكاملة بأمان.",
-        },
-        {
-          title: "لوحات تحليلات",
-          desc: "تحويل البيانات الخام لقرارات واضحة عن طريق تصورات بيانية.",
-        },
-        {
-          title: "تكامل الذكاء الاصطناعي",
-          desc: "ميزات ذكاء اصطناعي عملية تحل مشاكل حقيقية في شركتك.",
+          title: "أنظمة مخصصة",
+          desc: "لو شغلك محتاج نظام خاص على مقاسك — زي إدارة حجوزات، متابعة طلبات، مخزون، أو عيادة — بنجهزه ليك بالظبط زي ما شغلك ماشي.",
         },
       ],
-    },
-    whyWorkWithMe: {
-      eyebrow: "ليه تشتغل معايا",
-      title: "كل مشروع بنفس المعيار العالي",
-      description: "الجودة مش مرحلة أخيرة — دي جزء من طريقة كتابة كل سطر كود.",
-      items: [
-        { title: "كود آمن", desc: "ممارسات أمان مدمجة في كل طبقة من النظام." },
-        {
-          title: "بنية قابلة للتوسع",
-          desc: "مبنية عشان تكبر مع شركتك مش تعطلها.",
-        },
-        {
-          title: "واجهة متجاوبة",
-          desc: "شغالة بشكل مثالي على الديسكتوب والتابلت والموبايل.",
-        },
-        { title: "أداء سريع", desc: "محسّنة للسرعة من أول تحميل." },
-        { title: "كود نظيف", desc: "واضح، متسق، وسهل التسليم لأي فريق." },
-        {
-          title: "مشاريع قابلة للصيانة",
-          desc: "منظمة عشان أي تعديل مستقبلي يبقى بسيط.",
-        },
-        { title: "تطوير APIs", desc: "APIs موثوقة مصممة للتكامل." },
-        { title: "حلول أوفلاين", desc: "سوفتوير بيفضل شغال من غير إنترنت." },
-        { title: "توثيق", desc: "توثيق واضح عشان فريقك ميتعطلش أبدًا." },
-        {
-          title: "دعم النشر",
-          desc: "من إعداد السيرفر لحد الإطلاق، كل حاجة متغطية.",
-        },
-        { title: "تقنيات حديثة", desc: "تقنيات حديثة ومجربة في بيئة الإنتاج." },
-        {
-          title: "قابلية صيانة طويلة الأمد",
-          desc: "كود بيفضل سليم لسنين بعد الإطلاق.",
-        },
-      ],
-    },
-    process: {
-      eyebrow: "خطوات العمل",
-      title: "خطوات واضحة ومتوقعة",
-      description:
-        "من غير مفاجآت. كل مشروع بيمشي بنفس المسار المجرب من الفكرة للإطلاق.",
-      steps: [
-        {
-          title: "الاكتشاف",
-          description: "فهم شركتك، أهدافك، والمتطلبات التقنية.",
-        },
-        {
-          title: "التخطيط",
-          description: "تقسيم المشروع لخطة واضحة ومراحل محددة.",
-        },
-        {
-          title: "الرسم التخطيطي",
-          description: "بناء الشاشات وتدفق المستخدم قبل أي تصميم بصري.",
-        },
-        {
-          title: "تصميم الواجهة",
-          description: "تصميم واجهة نظيفة ومتناسقة مع هوية شركتك لكل شاشة.",
-        },
-        {
-          title: "التطوير",
-          description: "بناء النظام بكود نظيف، قابل للتوسع، وآمن الأنواع.",
-        },
-        {
-          title: "الاختبار",
-          description: "اختبار يدوي وآلي لكل الميزات والحالات الاستثنائية.",
-        },
-        {
-          title: "النشر",
-          description: "إطلاق النظام على الإنتاج مع CI/CD ومراقبة سليمة.",
-        },
-        {
-          title: "الدعم",
-          description: "صيانة مستمرة، إصلاح الأخطاء، وتحديثات الميزات.",
-        },
-      ],
-    },
-    architecture: {
-      eyebrow: "البنية التقنية",
-      title: "مبنية على أنماط تقنية مجربة وموثوقة",
-      description: "كل نظام بابنيه بيتبع نفس مبادئ البنية التقنية الموثوقة.",
-      diagrams: ["بنية التطبيق", "تدفق المصادقة", "تدفق النشر"],
     },
     featuredProjects: {
-      eyebrow: "أبرز المشاريع",
-      title: "أنظمة حقيقية، مبنية بالكامل",
+      eyebrow: "المشاريع",
+      title: "نماذج حقيقية من شغلنا",
       description:
-        "مزيج من منصات متكاملة و APIs خلفية فقط — كل واحد بيحل مشكلة تشغيلية حقيقية.",
+        "المتجر الإلكتروني في البداية، وبعده مشاريع عملية توضح المشكلة والحل والمميزات بالصور.",
+      problemLabel: "المشكلة",
+      solutionLabel: "الحل",
+      featuresLabel: "المميزات",
+      liveDemo: "معاينة الموقع",
+      viewDetails: "شوف الصور والتفاصيل",
+      whatsappOrder: "اطلب حاجة زي دي",
     },
     projectDetail: {
-      backToProjects: "العودة للمشاريع",
-      heroImage: "صورة رئيسية",
+      backToProjects: "رجوع للمشاريع",
       overview: "نظرة عامة",
       problem: "المشكلة",
       solution: "الحل",
       features: "المميزات",
-      techStack: "التقنيات المستخدمة",
-      architecture: "المعمارية",
-      challenges: "التحديات",
-      lessonsLearned: "الدروس المستفادة",
-      results: "النتائج والتأثير",
-      gallery: "معرض الصور",
-      screenshot: "لقطة شاشة",
-      videoWalkthrough: "فيديو شرح",
-      videoComingSoon: "الفيديو قريبًا",
-      relatedProjects: "مشاريع ذات صلة",
-      github: "جيت هب",
-      frontendRepo: "كود الفرونت إند",
-      backendRepo: "كود الباكند",
-      liveDemo: "معاينة حية",
+      gallery: "صور المشروع",
+      screenshot: "صورة",
+      videoWalkthrough: "فيديو للمشروع",
+      relatedProjects: "مشاريع تانية",
+      liveDemo: "معاينة الموقع",
+      orderSimilar: "اطلب زيّه على واتساب",
+      orderSimilarMessage: "أهلاً، شفت مشروع \"{title}\" وحابب أعمل حاجة شبهه.",
     },
-    techStack: {
-      eyebrow: "التقنيات المستخدمة",
-      title: "أدوات حديثة، مستخدمة بوعي",
+    packages: {
+      eyebrow: "الباقات",
+      title: "باقات واضحة تناسب حجم براندك",
       description:
-        "كل تقنية متختارة للموثوقية وقابلية الصيانة طويلة الأمد، مش بس لأنها تريند.",
-      categories: [
-        "الواجهة الأمامية",
-        "الواجهة الخلفية",
-        "قواعد البيانات",
-        "المصادقة",
-        "الاستضافة السحابية",
-        "DevOps",
-        "تطبيقات ديسكتوب",
-        "الأمان",
-        "الاختبار",
-      ],
-    },
-    uses: {
-      eyebrow: "أدواتي",
-      title: "اللي بستخدمه فعليًا يوم بيوم",
-      description:
-        "المحرر والأدوات وطريقة الشغل اللي وراء كل مشروع في الموقع ده.",
-      backToHome: "العودة للرئيسية",
-      currentlyTitle: "دلوقتي بشتغل على",
-      currentlyItems: [
-        "بناء أداة SaaS لفحص الأمان بالذكاء الاصطناعي (NestJS + Next.js + خدمة scanner منفصلة)",
-        "تطوير مهاراتي في NestJS architecture وsystem design",
-        "دراسة أساسيات الـ Red Team والـ offensive security",
-      ],
-      groups: [
+        "اختار الباقة المناسبة ليك دلوقتي وابعتلنا على واتساب نبدأ على طول.",
+      cta: "اطلب الباقة على واتساب",
+      recommendedBadge: "الأنسب للبراندات",
+      items: [
         {
-          title: "المحرر والترمينال",
-          items: ["VS Code", "Windows Terminal", "GitHub Copilot", "Warp"],
-        },
-        {
-          title: "اللغات والفريموركس",
-          items: [
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Node.js",
-            "Express",
-            "Laravel",
+          id: "starter",
+          name: "البداية",
+          price: "2500 ج",
+          description: "تبدأ بيها عرض منتجاتك واستقبال الطلبات بسرعة وبأقل تكلفة.",
+          features: [
+            "عرض منتجات",
+            "طلب واتساب",
+            "لوحة تحكم",
+            "لينك مجاني بدون دومين",
+            "صيانة شهر",
           ],
+          whatsappMessage: "أهلاً، حابب أبدأ في باقة البداية (2500 ج).",
+          featured: false,
         },
         {
-          title: "قواعد البيانات والـ ORM",
-          items: ["PostgreSQL", "Prisma", "Redis", "MongoDB"],
+          id: "brand",
+          name: "البراند",
+          price: "4500 ج",
+          description: "لبراند شكله احترافي بدومين خاص باسمه قدام العملاء.",
+          features: [
+            "كل ما سبق",
+            "ربط دومين خاص",
+            "صيانة شهرين",
+          ],
+          whatsappMessage: "أهلاً، حابب أستفسر عن باقة البراند (4500 ج).",
+          featured: true,
         },
         {
-          title: "DevOps والاستضافة",
-          items: ["Vercel", "Docker", "GitHub Actions", "Nginx"],
-        },
-        {
-          title: "التصميم والإنتاجية",
-          items: ["Figma", "Notion", "Linear", "Postman"],
+          id: "business",
+          name: "الأعمال",
+          price: "من 12000 ج",
+          description: "لو محتاج سيستم مخصص على مقاس شغلك بالكامل.",
+          features: [
+            "سيستم مخصص على VPS",
+            "صيانة 3 شهور",
+          ],
+          whatsappMessage: "أهلاً، حابب أستفسر عن باقة الأعمال (من 12000 ج).",
+          featured: false,
         },
       ],
+      note: "الصيانة تعني إصلاح أخطاء السيستم مجاناً، ولا تشمل إضافات جديدة. الدومين والاستضافة المدفوعة وتجديدهما على العميل.",
     },
-    clientDeliverables: {
-      eyebrow: "اللي هتستلمه",
-      title: "كل اللي محتاجه عشان تمتلك نظامك بالكامل",
-      description:
-        "من غير أي صناديق سوداء. بتاخد ملكية كاملة، توثيق، ودعم بعد الإطلاق.",
-      items: [
+    process: {
+      eyebrow: "خطوات العمل",
+      title: "4 خطوات بسيطة من الفكرة للتسليم",
+      description: "خطوات واضحة وسريعة من غير لف ولا تعقيد.",
+      steps: [
         {
-          title: "الكود المصدري",
-          desc: "كود كامل ونظيف — ملكك تحتفظ بيه وتطوره.",
-        },
-        { title: "التوثيق", desc: "توثيق تقني واضح لكل جزء في النظام." },
-        {
-          title: "تصميم قاعدة البيانات",
-          desc: "مخطط ERD وتوثيق الـ schema متضمّن.",
+          title: "نتفق",
+          description:
+            "بنتكلم على واتساب، نفهم طبيعة منتجاتك وشغلك، ونختار الباقة المناسبة ونتفق على كل التفاصيل.",
         },
         {
-          title: "توثيق الـ API",
-          desc: "الـ endpoints والبيانات وطرق المصادقة موثقة بالكامل.",
-        },
-        { title: "النشر", desc: "نظامك منشور وشغال على بيئة الإنتاج." },
-        {
-          title: "دليل التثبيت",
-          desc: "خطوات تفصيلية للتشغيل محليًا أو على السيرفر.",
+          title: "تصميم",
+          description:
+            "بنجهز شكل الموقع وألوانه بحيث يليق بهوية براندك ويكون مريح وسهل جداً على الموبايل.",
         },
         {
-          title: "دليل الصيانة",
-          desc: "إزاي تحافظ على سلامة النظام على المدى الطويل.",
+          title: "تنفيذ",
+          description:
+            "بنبني الموقع ولوحة التحكم ونربط زر الطلب على واتساب ونجرب كل حاجة عشان تشتغل بسلاسة.",
         },
         {
-          title: "دعم 30 يوم",
-          desc: "دعم بعد الإطلاق متضمّن من غير أي تكلفة إضافية.",
-        },
-        { title: "جلسة تدريب", desc: "جلسة شرح كاملة ليك أو لفريقك." },
-        {
-          title: "إصلاح الأخطاء",
-          desc: "أي مشكلة تظهر بعد الإطلاق بتتحل بسرعة.",
+          title: "تسليم",
+          description:
+            "بنسلمك الموقع شغال باللينك بتاعه، وبنشرحلك إزاي تضيف منتجاتك وتدير طلباتك بنفسك.",
         },
       ],
-    },
-    solutionsByIndustry: {
-      eyebrow: "حلول حسب المجال",
-      title: "أنظمة حقيقية، مبنية لمجالات فعلية",
-      description: "كل مشروع تحت ده خبرة عملية فعلية — مش قائمة مجالات عامة.",
-      items: [
-        {
-          title: "التجزئة والجملة",
-          desc: "الموردين، أوامر الشراء والبيع، وتتبع المخزون متعدد الفروع.",
-        },
-        {
-          title: "التعليم والتعلم الإلكتروني",
-          desc: "إنشاء الكورسات، التسجيل، ومتابعة تقدم الطلاب.",
-        },
-        {
-          title: "الخدمات المهنية",
-          desc: "اكتشاف الخبراء، حجز متعدد الخطوات، ومعالجة الدفع.",
-        },
-        {
-          title: "منصات التوظيف",
-          desc: "عروض الوظائف، الملفات الشخصية، وأداء عالي في القراءات المتزامنة.",
-        },
-        {
-          title: "الفعاليات والمسابقات",
-          desc: "تسجيل الفرق، التسليم عبر GitHub، والتصحيح اللحظي من الإدارة.",
-        },
-      ],
-    },
-    interactiveDemo: {
-      eyebrow: "عروض تفاعلية",
-      title: "شوف النظام قبل ما تقرر",
-      description:
-        "عروض حية وتفاعلية لوحدات النظام الفعلية — مش مجرد صور ثابتة.",
-      openDemo: "افتح العرض",
-      items: [
-        {
-          title: "عرض ERP",
-          desc: "المشتريات والمبيعات والمخزون في مساحة عمل واحدة.",
-        },
-        { title: "عرض CRM", desc: "متابعة مسار العملاء والصفقات والنشاط." },
-        { title: "عرض POS", desc: "تدفق دفع سريع مصمم للمحلات والمطاعم." },
-        {
-          title: "عرض لوحة التحكم",
-          desc: "مقاييس لحظية وتحكم شامل في النظام.",
-        },
-        {
-          title: "عرض المخزون",
-          desc: "مستويات المخزون، الحركات، وتنبيهات النقص.",
-        },
-      ],
-    },
-    statistics: {
-      items: [
-        { label: "مشروع مُنجز" },
-        { label: "سنة خبرة" },
-        { label: "نشر على بيئة إنتاج" },
-        { label: "تقنية مستخدمة" },
-        { label: "مستخدم متزامن تم التعامل معهم" },
-      ],
-    },
-    testimonials: {
-      eyebrow: "آراء العملاء",
-      title: "رأي العملاء",
-      description:
-        "آراء تجريبية — جاهزة الهيكل لاستقبال تقييمات عملاء حقيقيين.",
     },
     faq: {
       eyebrow: "الأسئلة الشائعة",
-      title: "أهم الأسئلة وإجاباتها",
+      title: "أسئلة بتتكرر كتير",
       items: [
         {
-          question: "المشروع بياخد قد إيه؟",
+          question: "الطلب على واتساب بيشتغل إزاي؟",
           answer:
-            "معظم الأنظمة بتاخد من 3 لـ 8 أسابيع حسب حجم المشروع، من لوحة تحكم بسيطة لنظام ERP متكامل. هتاخد جدول زمني واضح بعد مرحلة الاكتشاف.",
+            "العميل بيتصفح منتجاتك ويختار اللي عايزه ويكتب اسمه وعنوانه، ولما يدوس طلب بتتفتحله رسالة جاهزة ومتنسقة فيها كل المنتجات والأسعار تتبعتلك على واتساب فوراً.",
         },
         {
-          question: "النظام ممكن يشتغل من غير إنترنت؟",
+          question: "هل هقدر أضيف وأعدّل المنتجات بنفسي؟",
           answer:
-            "أيوه. بابني تطبيقات ديسكتوب Offline-first وأقدر أصمم أنظمة تفضل شغالة باتصال إنترنت محدود أو من غيره خالص.",
+            "أيوه طبعاً. الموقع معاه لوحة تحكم سهلة تفتحها من الموبايل أو الكمبيوتر، تقدر تضيف منتجات، تغيّر الأسعار، أو تعمل خصومات في أي وقت.",
         },
         {
-          question: "ممكن يتخصص حسب احتياجي؟",
+          question: "إيه الفرق بين باقة البداية وباقة البراند؟",
           answer:
-            "كل نظام بيتبنى خصيصًا حسب طريقة شغلك — مفيش أي قالب جامد. الميزات والصلاحيات والتدفقات متصممة على مقاس شركتك فعليًا.",
+            "الباقتين فيهم نفس موقع عرض المنتجات وطلب واتساب ولوحة التحكم. باقة البداية بتكون بلينك مجاني بدون دومين وصيانة شهر، أما باقة البراند فبتربطلك دومين خاص باسم براندك ومعاها صيانة شهرين.",
         },
         {
-          question: "بتقدم دعم بعد التسليم؟",
+          question: "الصيانة بتشمل إيه؟",
           answer:
-            "أيوه، كل مشروع بيشمل 30 يوم دعم بعد الإطلاق، وصيانة مستمرة متاحة بعد كده.",
+            "الصيانة تعني إصلاح أخطاء السيستم مجاناً خلال فترة الباقة، ولا تشمل إضافات جديدة. والدومين والاستضافة المدفوعة وتجديدهما بيكونوا على العميل.",
         },
         {
-          question: "بتتكفل بالنشر؟",
+          question: "هل الموقع هيكون مناسب للموبايل؟",
           answer:
-            "أيوه. بتولى النشر بالكامل — إعداد السيرفر، CI/CD، الدومينات، والمراقبة — عشان النظام يبقى شغال ومستقر من أول يوم.",
-        },
-        {
-          question: "أقدر أطلب تحديثات مستقبلية؟",
-          answer:
-            "أكيد. بما إنك بتستلم الكود المصدري الكامل والتوثيق، تقدر تطلب تحديثات في أي وقت، سواء مني أو من فريقك.",
+            "أكيد، الأولوية عندنا لشكل الموبايل وسرعته لأن أغلب عملاء البراندات بيدخلوا من إنستجرام وتيك توك وفيسبوك من الموبايل.",
         },
       ],
     },
     contact: {
-      eyebrow: "تواصل معايا",
-      title: "يلا نبني حاجة كويسة مع بعض.",
-      description: "عندك مشروع في بالك؟ قولي هتبني إيه وهرد عليك خلال 24 ساعة.",
-      badge: "متاح لمشاريع جديدة",
-      emailMe: "ابعتلي إيميل",
-      downloadCv: "حمّل السيرة الذاتية",
+      eyebrow: "تواصل معنا",
+      title: "جاهز تعمل موقع شيك لبراندك؟",
+      description:
+        "ابعتلنا على واتساب واحكيلنا عن براندك ومنتجاتك، وهنساعدك تختار الباقة الأنسب ليك.",
+      badge: "متاحين لاستقبال طلبات جديدة",
+      whatsappBtn: "ابعتلنا على واتساب",
+      whatsappMessage: "أهلاً، حابب أبدأ موقع لبراند وأستفسر عن التفاصيل.",
+      emailMe: "ابعت إيميل",
       bookCall: "احجز مكالمة",
-      locationLabel: "البحيرة، مصر — متاح للعمل عن بعد",
+      locationLabel: "مصر — متاحين أونلاين لكل المحافظات",
       form: {
-        title: "أو ابعتلي رسالة مباشرة",
+        title: "أو ابعتلنا رسالة هنا",
         name: "اسمك",
         email: "إيميلك",
-        message: "احكيلي عن مشروعك",
+        message: "قولنا باختصار عن براندك أو اللي محتاجه",
         send: "ابعت الرسالة",
         sending: "جاري الإرسال...",
-        success: "تمام! الرسالة اتبعتت — هرد عليك خلال 24 ساعة.",
-        error: "حصلت مشكلة. جرب تاني أو ابعتلي إيميل مباشرة.",
+        success: "وصلت رسالتك! هنرد عليك في أقرب وقت.",
+        error: "حصلت مشكلة. جرب تاني أو كلمنا على واتساب مباشرة.",
       },
       booking: {
         title: "احجز مكالمة",
-        description: "اختار الميعاد اللي يناسبك وهأكده لك بالإيميل.",
+        description: "اختار الميعاد اللي يناسبك وهنأكدلك على الإيميل.",
         name: "اسمك",
         email: "إيميلك",
-        topic: "عايز تتكلم في إيه؟",
+        topic: "حابب تتكلم في إيه؟",
         date: "التاريخ",
         time: "الوقت",
-        notes: "أي حاجة عايز تقولها؟ (اختياري)",
+        notes: "أي تفاصيل تانية؟ (اختياري)",
         submit: "أكد الحجز",
         submitting: "جاري الحجز...",
-        success: "تم الحجز! هشوفك في الميعاد ده.",
+        success: "تم الحجز! هنكلمك في الميعاد ده.",
         error: "حصلت مشكلة. جرب تاني.",
         close: "إغلاق",
       },
     },
     footer: {
       tagline:
-        "بابني أنظمة أعمال سريعة، آمنة، وقابلة للتوسع لشركات محتاجة سوفتوير تقدر تثق فيه.",
+        "مواقع شيك لأصحاب البراندات الصغيرة لعرض المنتجات واستقبال الطلبات على واتساب بسهولة.",
       quickLinks: "روابط سريعة",
-      connect: "تواصل",
+      connect: "تواصل معنا",
       rights: "جميع الحقوق محفوظة.",
       backToTop: "ارجع لفوق",
     },
     about: {
-      eyebrow: "نبذة عني",
-      title: "المطور اللي وراء الشغل ده",
+      eyebrow: "عنّا",
+      title: "مواقع بسيطة وشيك معمولة لنجاح براندك",
       intro:
-        "أنا DevCore، مطور فُل ستاك بركز على بناء أنظمة أعمال بمستوى إنتاجي — ERPs، منصات عيادات، ومتاجر إلكترونية — بمعمارية نظيفة وواجهات ثنائية اللغة جاهزة لـ RTL.",
-      journeyTitle: "رحلتي",
+        "في DevCore بنساعد أصحاب البراندات الصغيرة يظهروا بشكل احترافي قدام عملائهم من خلال مواقع عرض منتجات سريعة، طلب مباشر على واتساب، ولوحة تحكم سهلة.",
+      journeyTitle: "ليه شغلنا مناسب لبراندك؟",
       journey: [
         {
-          title: "أساسيات الباكند",
+          title: "شكل مريح على الموبايل",
           description:
-            "بدأت ببناء REST APIs بـ Node.js وNestJS، مع تركيز على معمارية نظيفة ومعيارية وتصميم قواعد بيانات بـ PostgreSQL وMongoDB.",
+            "أغلب عملاءك بيدخلوا من الموبايل عن طريق السوشيال ميديا، عشان كده بنركز إن الموقع يكون واضح وسريع ومريح في التصفح من الموبايل.",
         },
         {
-          title: "أنظمة فُل ستاك",
+          title: "تحكم كامل بنفسك",
           description:
-            "توسعت لتسليم فُل ستاك كامل بـ Next.js وReact، وبنيت منصات ERP ومتاجر إلكترونية ثنائية اللغة من الألف للياء لشركات حقيقية.",
+            "مش هتحتاج تستنى حد عشان تغير سعر أو تضيف منتج جديد — كل حاجة بتعملها بنفسك من لوحة التحكم.",
         },
         {
-          title: "ممارسات إنتاجية",
+          title: "طلبات أسرع على واتساب",
           description:
-            "تبنيت أمان متعدد الطبقات واستراتيجيات كاش وعمليات آمنة بالـ transactions كممارسة أساسية في كل مشروع.",
+            "من غير خطوات تسجيل معقدة تزهّق العميل — الطلب بيوصلك متنسق وواضح على واتساب فوراً.",
         },
       ],
-      approachTitle: "طريقة شغلي",
+      approachTitle: "وعدنا ليك",
       approach:
-        "بفضّل معمارية طبقات صارمة، عقود typed من الألف للياء، وبني اللي مطلوب بالظبط بس — من غير هندسة زايدة أو وقت ضايع.",
-      ctaTitle: "يلا نشتغل مع بعض",
-      ctaDescription: "عندك نظام محتاج بناء أو إصلاح؟ يشرفني أسمع عنه.",
-      downloadResume: "تحميل السيرة الذاتية",
+        "أسعار واضحة، اتفاق صريح من البداية، وتصميم شيك يليق ببراندك.",
+      ctaTitle: "جاهز تبدأ موقع براندك؟",
+      ctaDescription: "كلمنا على واتساب وخلينا نبدأ.",
+      downloadResume: "تحميل الملف",
+    },
+    uses: {
+      eyebrow: "الأدوات",
+      title: "أدوات الشغل",
+      description: "الأدوات اللي بنستخدمها في تجهيز المشاريع.",
+      backToHome: "العودة للرئيسية",
+      currentlyTitle: "التركيز الحالي",
+      currentlyItems: [
+        "تصميم متاجر عرض منتجات بطلب مباشر على واتساب",
+        "تجهيز لوحات تحكم بسيطة لأصحاب البراندات",
+      ],
+      groups: [
+        {
+          title: "التصميم والإنتاجية",
+          items: ["Figma", "Notion", "Linear"],
+        },
+      ],
     },
     blog: {
-      eyebrow: "كتابة",
-      title: "ملاحظات عن بناء السوفتوير",
+      eyebrow: "مقالات",
+      title: "نصائح لأصحاب البراندات",
       description:
-        "أفكار عن المعمارية والأداء وتسليم منتجات ثنائية اللغة — مقالات جديدة قريبًا.",
+        "أفكار عملية تساعدك تعرض منتجاتك بشكل أحسن وتزود طلباتك على واتساب.",
       emptyTitle: "لسه مفيش مقالات",
-      emptyDescription: "بشتغل على أول المقالات. تابعني قريب أو على لينكدإن.",
+      emptyDescription: "بنجهز مقالات مفيدة قريب.",
       readMore: "اقرأ المزيد",
-      backToBlog: "العودة للمدونة",
+      backToBlog: "العودة للمقالات",
       newsletter: {
-        title: "استلم المقالات الجديدة بالإيميل",
-        description: "من غير سبام — بس إشعار لما مقال جديد ينزل.",
+        title: "استلم المقالات الجديدة على إيميلك",
+        description: "مقالات مفيدة بدون إزعاج.",
         placeholder: "you@example.com",
         subscribe: "اشترك",
-        success: "تم الاشتراك — شكرًا!",
-        error: "حصل خطأ، حاول تاني.",
+        success: "تم الاشتراك — شكراً!",
+        error: "حصل خطأ، جرب تاني.",
       },
     },
   },

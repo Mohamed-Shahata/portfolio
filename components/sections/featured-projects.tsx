@@ -9,7 +9,10 @@ export function FeaturedProjects({ projects }: { projects: Project[] }) {
   const { t } = useLocale();
 
   return (
-    <section id="projects" className="relative px-6 py-24 sm:py-32">
+    <section
+      id="projects"
+      className="relative scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24"
+    >
       <div className="mx-auto max-w-6xl">
         <SectionTitle
           eyebrow={t.featuredProjects.eyebrow}
@@ -17,12 +20,12 @@ export function FeaturedProjects({ projects }: { projects: Project[] }) {
           description={t.featuredProjects.description}
         />
 
-        <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:mt-14 lg:grid-cols-2">
           {projects.map((project, i) => (
             <ProjectCard
               key={project.slug}
               project={project}
-              delay={(i % 3) * 0.06}
+              delay={(i % 2) * 0.06}
             />
           ))}
         </div>

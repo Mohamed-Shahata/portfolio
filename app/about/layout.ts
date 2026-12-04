@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "عنّا",
   description:
-    "Backend-focused full-stack developer building production-grade SaaS, ERP, and business systems with NestJS, Next.js, and PostgreSQL.",
+    "مواقع شيك لعرض المنتجات بطلب مباشر على واتساب ولوحة تحكم سهلة لأصحاب البراندات الصغيرة.",
 };
 
 export default function AboutLayout({

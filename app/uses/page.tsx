@@ -21,7 +21,7 @@ export default function UsesPage() {
             href="/"
             className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
           >
-            <ArrowLeft className="size-4" />
+            <ArrowLeft className="size-4 rtl:rotate-180" />
             {u.backToHome}
           </Link>
 

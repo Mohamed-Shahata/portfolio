@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "المقالات",
   description:
-    "Notes on backend architecture, NestJS, Next.js, and lessons learned building production systems.",
+    "نصائح وأفكار عملية لأصحاب البراندات الصغيرة لعرض منتجاتهم أونلاين واستقبال الطلبات على واتساب.",
 };
 
 export default function BlogLayout({

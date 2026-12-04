@@ -4,11 +4,12 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, MessageCircle, X } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { LocaleToggle } from "@/components/ui/locale-toggle";
 import { cn } from "@/lib/utils";
 import { useLocale } from "@/lib/i18n/locale-context";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -36,6 +37,8 @@ export function Navbar() {
       .catch(() => setAvailability(null));
   }, []);
 
+  const whatsappHref = getWhatsAppUrl(t.hero.whatsappMessage);
+
   return (
     <header
       className={cn(
@@ -45,52 +48,58 @@ export function Navbar() {
     >
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6"
+        className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6"
       >
-        <Link href="/" className="text-sm font-semibold tracking-tight">
-          Dev<span className="gradient-text">Core</span>
-        </Link>
+        <div className="flex items-center gap-2.5">
+          <Link href="/" className="text-sm font-semibold tracking-tight">
+            Dev<span className="gradient-text">Core</span>
+          </Link>
 
-        {availability && (
-          <span
-            className="flex items-center gap-1.5 rounded-full border border-border bg-surface px-2 py-1 text-xs text-muted sm:px-3"
-            title={
-              availability.status === "busy"
-                ? t.availability.busy
-                : availability.status === "available_after" &&
-                    availability.availableFrom
-                  ? t.availability.availableFrom.replace(
-                      "{date}",
-                      new Date(availability.availableFrom).toLocaleDateString(),
-                    )
-                  : t.availability.available
-            }
-          >
+          {availability && (
             <span
-              className={cn(
-                "size-1.5 shrink-0 rounded-full",
+              className="flex items-center gap-1.5 rounded-full border border-border bg-surface px-2 py-1 text-xs text-muted sm:px-3"
+              title={
                 availability.status === "busy"
-                  ? "bg-destructive"
-                  : availability.status === "available_after"
-                    ? "bg-accent"
-                    : "bg-success",
-              )}
-            />
-            <span className="hidden sm:inline">
-              {availability.status === "busy"
-                ? t.availability.busy
-                : availability.status === "available_after" &&
-                    availability.availableFrom
-                  ? t.availability.availableFrom.replace(
-                      "{date}",
-                      new Date(availability.availableFrom).toLocaleDateString(),
-                    )
-                  : t.availability.available}
+                  ? t.availability.busy
+                  : availability.status === "available_after" &&
+                      availability.availableFrom
+                    ? t.availability.availableFrom.replace(
+                        "{date}",
+                        new Date(
+                          availability.availableFrom,
+                        ).toLocaleDateString(),
+                      )
+                    : t.availability.available
+              }
+            >
+              <span
+                className={cn(
+                  "size-1.5 shrink-0 rounded-full",
+                  availability.status === "busy"
+                    ? "bg-destructive"
+                    : availability.status === "available_after"
+                      ? "bg-accent"
+                      : "bg-success",
+                )}
+              />
+              <span className="hidden lg:inline">
+                {availability.status === "busy"
+                  ? t.availability.busy
+                  : availability.status === "available_after" &&
+                      availability.availableFrom
+                    ? t.availability.availableFrom.replace(
+                        "{date}",
+                        new Date(
+                          availability.availableFrom,
+                        ).toLocaleDateString(),
+                      )
+                    : t.availability.available}
+              </span>
             </span>
-          </span>
-        )}
+          )}
+        </div>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-6 md:flex">
           {t.nav.links.map((link) => (
             <li key={link.href}>
               <Link
@@ -115,22 +124,26 @@ export function Navbar() {
 
         <div className="hidden items-center gap-3 md:flex">
           <LocaleToggle />
-          <Link
-            href={toHash("#contact")}
+          <a
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
             className={buttonVariants({ variant: "gradient", size: "sm" })}
           >
+            <MessageCircle className="size-3.5" />
             {t.nav.contact}
-          </Link>
+          </a>
         </div>
 
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-2.5 md:hidden">
           <LocaleToggle />
           <button
-            className="text-foreground"
+            className="flex size-9 items-center justify-center rounded-lg text-foreground"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
+            aria-expanded={open}
           >
-            {open ? <X className="size-6" /> : <Menu className="size-6" />}
+            {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
         </div>
       </nav>
@@ -144,13 +157,13 @@ export function Navbar() {
             transition={{ duration: 0.25, ease: "easeOut" }}
             className="overflow-hidden glass border-t border-border md:hidden"
           >
-            <ul className="flex flex-col gap-1 px-6 py-4">
+            <ul className="flex flex-col gap-1 px-4 py-4">
               {t.nav.links.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={toHash(link.href)}
                     onClick={() => setOpen(false)}
-                    className="block py-2 text-sm text-muted transition-colors hover:text-foreground"
+                    className="block py-2.5 text-sm text-muted transition-colors hover:text-foreground"
                   >
                     {link.label}
                   </Link>
@@ -161,20 +174,23 @@ export function Navbar() {
                   <Link
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="block py-2 text-sm text-muted transition-colors hover:text-foreground"
+                    className="block py-2.5 text-sm text-muted transition-colors hover:text-foreground"
                   >
                     {link.label}
                   </Link>
                 </li>
               ))}
               <li className="pt-2">
-                <Link
-                  href={toHash("#contact")}
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
-                  className="inline-flex h-10 w-full items-center justify-center rounded-full bg-linear-to-r from-accent to-accent-2 text-sm font-medium text-white"
+                  className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-linear-to-r from-accent to-accent-2 text-sm font-medium text-white"
                 >
+                  <MessageCircle className="size-4" />
                   {t.nav.contact}
-                </Link>
+                </a>
               </li>
             </ul>
           </motion.div>

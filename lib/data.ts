@@ -1,7 +1,39 @@
 import { prisma } from "@/lib/db";
 import { dbProjectToProject } from "@/lib/project-mapper";
-import { PROJECTS, type Project } from "@/lib/projects-data";
+import {
+  PROJECTS,
+  SHOWCASE_PROJECT_SLUGS,
+  type Project,
+} from "@/lib/projects-data";
 import { BLOG_POSTS, type BlogPost } from "@/lib/blog-data";
+
+const HIDDEN_BACKEND_SLUGS = new Set([
+  "courses-platform",
+  "booking-platform",
+  "bitx-marathon",
+  "aqdam",
+]);
+
+function normalizeShowcaseProject(dbProject: Project): Project {
+  const curated = PROJECTS.find((p) => p.slug === dbProject.slug);
+  if (!curated) {
+    return {
+      ...dbProject,
+      metrics: [],
+      results: undefined,
+      ar: { ...dbProject.ar, results: undefined },
+    };
+  }
+  return {
+    ...curated,
+    images:
+      dbProject.images && dbProject.images.length > 0
+        ? dbProject.images
+        : curated.images,
+    liveUrl: dbProject.liveUrl || curated.liveUrl,
+    videoUrl: dbProject.videoUrl ?? curated.videoUrl,
+  };
+}
 
 export async function getPublishedProjects(): Promise<Project[]> {
   try {
@@ -10,7 +42,20 @@ export async function getPublishedProjects(): Promise<Project[]> {
       orderBy: { order: "asc" },
     });
     if (rows && rows.length > 0) {
-      return rows.map(dbProjectToProject);
+      const mapped = rows
+        .filter((row) => !HIDDEN_BACKEND_SLUGS.has(row.slug))
+        .map((row) => normalizeShowcaseProject(dbProjectToProject(row)));
+
+      const orderMap = new Map<string, number>(
+        SHOWCASE_PROJECT_SLUGS.map((slug, idx) => [slug, idx]),
+      );
+
+      // Ensure the WhatsApp store is always first, followed by curated projects
+      return mapped.sort((a, b) => {
+        const orderA = orderMap.get(a.slug) ?? 999;
+        const orderB = orderMap.get(b.slug) ?? 999;
+        return orderA - orderB;
+      });
     }
   } catch (err) {
     console.warn("⚠️ getPublishedProjects DB query failed (falling back to static PROJECTS):", err);
@@ -24,7 +69,9 @@ export async function getProjectBySlugDb(
   try {
     const row = await prisma.project.findUnique({ where: { slug } });
     if (row) {
-      return row.published ? dbProjectToProject(row) : undefined;
+      return row.published
+        ? normalizeShowcaseProject(dbProjectToProject(row))
+        : undefined;
     }
   } catch (err) {
     console.warn(`⚠️ getProjectBySlugDb(${slug}) DB query failed (falling back):`, err);

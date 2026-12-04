@@ -25,9 +25,11 @@ export function SectionTitle({
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={cn(
-        "flex flex-col gap-4 max-w-2xl",
-        align === "center" ? "items-center text-center mx-auto" : "items-start text-left",
-        className
+        "flex flex-col gap-3 sm:gap-4 max-w-2xl",
+        align === "center"
+          ? "items-center text-center mx-auto"
+          : "items-start text-start",
+        className,
       )}
     >
       {eyebrow && (
@@ -35,11 +37,11 @@ export function SectionTitle({
           {eyebrow}
         </span>
       )}
-      <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-foreground">
+      <h2 className="text-2xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-foreground">
         {title}
       </h2>
       {description && (
-        <p className="text-base sm:text-lg text-muted leading-relaxed">
+        <p className="text-sm sm:text-lg text-muted leading-relaxed">
           {description}
         </p>
       )}

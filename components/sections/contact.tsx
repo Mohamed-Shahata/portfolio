@@ -1,14 +1,11 @@
 "use client";
 
-import { useState, useEffect, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import {
   Mail,
-  Code2,
-  Briefcase,
   MessageCircle,
   MapPin,
   Circle,
-  Download,
   Send,
   Loader2,
   CheckCircle2,
@@ -20,21 +17,14 @@ import { SectionTitle } from "@/components/ui/section-title";
 import { buttonVariants } from "@/components/ui/button";
 import { useLocale } from "@/lib/i18n/locale-context";
 import { BookingModal } from "@/components/sections/booking-modal";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Contact() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
   >("idle");
   const [isBookingOpen, setIsBookingOpen] = useState(false);
-  const [resumeUrl, setResumeUrl] = useState<string | null>(null);
-
-  useEffect(() => {
-    fetch("/api/about")
-      .then((res) => res.json())
-      .then((data) => setResumeUrl(data?.resumeUrl ?? null))
-      .catch(() => setResumeUrl(null));
-  }, []);
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -62,32 +52,27 @@ export function Contact() {
     }
   };
 
+  const whatsappHref = getWhatsAppUrl(t.contact.whatsappMessage);
+
   const CONTACT_ITEMS = [
+    {
+      icon: MessageCircle,
+      label: locale === "ar" ? "واتساب مباشر" : "WhatsApp Direct",
+      href: whatsappHref,
+    },
     {
       icon: Mail,
       label: "mohamedmrslan@gmail.com",
       href: "mailto:mohamedmrslan@gmail.com",
     },
-    {
-      icon: Code2,
-      label: "github.com/Mohamed-Shahata",
-      href: "https://github.com/Mohamed-Shahata",
-    },
-    {
-      icon: Briefcase,
-      label: "linkedin.com/in/mohamed-shahata-895708261",
-      href: "https://linkedin.com/in/mohamed-shahata-895708261",
-    },
-    {
-      icon: MessageCircle,
-      label: "WhatsApp Chat",
-      href: "https://wa.me/201152432513",
-    },
     { icon: MapPin, label: t.contact.locationLabel, href: undefined },
   ];
 
   return (
-    <section id="contact" className="relative px-6 py-24 sm:py-32">
+    <section
+      id="contact"
+      className="relative scroll-mt-20 px-4 py-16 sm:px-6 sm:py-24"
+    >
       <div className="mx-auto max-w-3xl text-center">
         <SectionTitle
           eyebrow={t.contact.eyebrow}
@@ -100,7 +85,7 @@ export function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.15 }}
-          className="mt-8 flex justify-center"
+          className="mt-6 flex justify-center sm:mt-8"
         >
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-1.5 text-xs font-medium text-muted">
             <Circle className="size-2 fill-success text-success" />
@@ -113,43 +98,56 @@ export function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center"
+          className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:justify-center"
         >
           <a
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({
+              variant: "gradient",
+              size: "lg",
+              className: "w-full sm:w-auto",
+            })}
+          >
+            <MessageCircle className="size-4.5" />
+            {t.contact.whatsappBtn}
+          </a>
+          <a
             href="mailto:mohamedmrslan@gmail.com"
-            className={buttonVariants({ variant: "gradient", size: "lg" })}
+            className={buttonVariants({
+              variant: "outline",
+              size: "lg",
+              className: "w-full sm:w-auto",
+            })}
           >
             <Mail className="size-4" />
             {t.contact.emailMe}
           </a>
-          <a
-            href={resumeUrl || "/DevCore-CV.pdf"}
-            download
-            target="_blank"
-            rel="noopener noreferrer"
-            className={buttonVariants({ variant: "outline", size: "lg" })}
-          >
-            <Download className="size-4" />
-            {t.contact.downloadCv}
-          </a>
           <button
             type="button"
             onClick={() => setIsBookingOpen(true)}
-            className={buttonVariants({ variant: "outline", size: "lg" })}
+            className={buttonVariants({
+              variant: "outline",
+              size: "lg",
+              className: "w-full sm:w-auto",
+            })}
           >
             <CalendarClock className="size-4" />
             {t.contact.bookCall}
           </button>
         </motion.div>
 
-        <div className="mt-14 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div className="mt-10 grid grid-cols-1 gap-3 sm:mt-12 sm:grid-cols-3">
           {CONTACT_ITEMS.map((item, i) => {
             const content = (
               <>
-                <div className="flex size-9 items-center justify-center rounded-lg bg-accent-soft text-accent">
+                <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent">
                   <item.icon className="size-4" />
                 </div>
-                <span className="text-sm text-muted">{item.label}</span>
+                <span className="truncate text-sm text-muted">
+                  {item.label}
+                </span>
               </>
             );
             return (
@@ -184,7 +182,7 @@ export function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="mt-14 rounded-2xl border border-border bg-surface p-6 text-left sm:p-8"
+          className="mt-10 rounded-2xl border border-border bg-surface p-5 text-start sm:mt-12 sm:p-8"
         >
           <h3 className="text-base font-medium text-foreground">
             {t.contact.form.title}
@@ -219,7 +217,7 @@ export function Contact() {
               className={buttonVariants({
                 variant: "gradient",
                 size: "lg",
-                className: "self-start",
+                className: "w-full sm:w-auto sm:self-start",
               })}
             >
               {status === "sending" ? (

@@ -24,9 +24,9 @@ const geistMono = Geist_Mono({
 
 const SITE_URL = "https://devcore.dev";
 const SITE_TITLE =
-  "DevCore | Full Stack Software Agency-Grade Development";
+  "DevCore | موقع شيك لبراندك لعرض المنتجات واستقبال طلبات واتساب";
 const SITE_DESCRIPTION =
-  "I design and develop modern web applications, SaaS platforms, business systems, APIs, and desktop solutions that help businesses grow.";
+  "مواقع عرض منتجات بطلب مباشر على واتساب، لوحات تحكم سهلة، وأنظمة مخصصة لأصحاب البراندات الصغيرة.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   keywords: [
-    "full stack developer",
-    "ERP development",
-    "SaaS development",
-    "NestJS",
-    "Next.js",
-    "business systems",
+    "موقع براند",
+    "متجر إلكتروني",
+    "طلب واتساب",
+    "عرض منتجات",
+    "لوحة تحكم",
+    "أصحاب البراندات",
   ],
   robots: {
     index: true,
@@ -74,7 +74,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="ar"
+      dir="rtl"
       suppressHydrationWarning
       className={`${inter.variable} ${cairo.variable} ${geistMono.variable} h-full antialiased`}
     >

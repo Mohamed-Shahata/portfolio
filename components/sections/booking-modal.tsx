@@ -53,7 +53,7 @@ export function BookingModal({ onClose }: { onClose: () => void }) {
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-2xl border border-border bg-surface p-6 text-left shadow-xl"
+        className="w-full max-w-md rounded-2xl border border-border bg-surface p-6 text-start shadow-xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between">

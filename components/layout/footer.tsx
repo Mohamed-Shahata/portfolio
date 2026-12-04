@@ -4,57 +4,60 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import {
   ArrowUp,
-  Code2,
-  Briefcase,
   Mail,
+  MessageCircle,
   PlaySquare,
   Music2,
 } from "lucide-react";
 import { useLocale } from "@/lib/i18n/locale-context";
-
-const SOCIALS = [
-  { key: "GitHub", href: "https://github.com/Mohamed-Shahata", icon: Code2 },
-  {
-    key: "LinkedIn",
-    href: "https://linkedin.com/in/mohamed-shahata-895708261",
-    icon: Briefcase,
-  },
-  { key: "Email", href: "mailto:mohamedmrslan@gmail.com", icon: Mail },
-  {
-    key: "YouTube",
-    href: "https://www.youtube.com/channel/UCUoQyWlxfL2y_8A_LQIH8tw",
-    icon: PlaySquare,
-  },
-  {
-    key: "TikTok",
-    href: "https://www.tiktok.com/@devcore1?_t=ZS-8wOd7y5mkmW&_r=1",
-    icon: Music2,
-  },
-];
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Footer() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const pathname = usePathname();
   const isHome = pathname === "/";
   const toHash = (hash: string) => (isHome ? hash : `/${hash}`);
+
+  const SOCIALS = [
+    {
+      key: locale === "ar" ? "واتساب" : "WhatsApp",
+      href: getWhatsAppUrl(t.hero.whatsappMessage),
+      icon: MessageCircle,
+    },
+    {
+      key: locale === "ar" ? "الإيميل" : "Email",
+      href: "mailto:mohamedmrslan@gmail.com",
+      icon: Mail,
+    },
+    {
+      key: "YouTube",
+      href: "https://www.youtube.com/channel/UCUoQyWlxfL2y_8A_LQIH8tw",
+      icon: PlaySquare,
+    },
+    {
+      key: "TikTok",
+      href: "https://www.tiktok.com/@devcore1?_t=ZS-8wOd7y5mkmW&_r=1",
+      icon: Music2,
+    },
+  ];
 
   return (
     <footer
       aria-label="Site footer"
       className="relative border-t border-border bg-background-elevated"
     >
-      <div className="mx-auto max-w-6xl px-6 py-14">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
         <div className="flex flex-col gap-10 md:flex-row md:justify-between">
           <div className="max-w-xs">
             <span className="text-sm font-semibold tracking-tight">
               Dev<span className="gradient-text">Core</span>
             </span>
-            <p className="mt-3 text-sm text-muted leading-relaxed">
+            <p className="mt-3 text-sm leading-relaxed text-muted">
               {t.footer.tagline}
             </p>
           </div>
 
-          <div className="flex gap-16">
+          <div className="flex flex-wrap gap-12 sm:gap-16">
             <div>
               <h4 className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
                 {t.footer.quickLinks}
@@ -96,7 +99,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col-reverse items-center justify-between gap-4 border-t border-border pt-6 sm:flex-row">
+        <div className="mt-10 flex flex-col-reverse items-center justify-between gap-4 border-t border-border pt-6 sm:mt-12 sm:flex-row">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} DevCore. {t.footer.rights}
           </p>
