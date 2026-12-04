@@ -15,7 +15,7 @@ const LocaleContext = createContext<LocaleContextValue | undefined>(undefined);
 const STORAGE_KEY = "portfolio-locale";
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("ar");
+  const [locale, setLocale] = useState<Locale>("en");
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY) as Locale | null;

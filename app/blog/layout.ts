@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "المقالات",
+  title: "Blog",
   description:
-    "نصائح وأفكار عملية لأصحاب البراندات الصغيرة لعرض منتجاتهم أونلاين واستقبال الطلبات على واتساب.",
+    "Practical tips for small brand owners to showcase products online and get WhatsApp orders.",
 };
 
 export default function BlogLayout({

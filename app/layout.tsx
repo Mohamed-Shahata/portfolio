@@ -24,9 +24,9 @@ const geistMono = Geist_Mono({
 
 const SITE_URL = "https://devcore.dev";
 const SITE_TITLE =
-  "DevCore | موقع شيك لبراندك لعرض المنتجات واستقبال طلبات واتساب";
+  "DevCore | Sleek Websites for Brands — Product Showcase & WhatsApp Orders";
 const SITE_DESCRIPTION =
-  "مواقع عرض منتجات بطلب مباشر على واتساب، لوحات تحكم سهلة، وأنظمة مخصصة لأصحاب البراندات الصغيرة.";
+  "Product showcase websites with direct WhatsApp ordering, easy admin dashboards, and custom systems for small and growing brands.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   keywords: [
-    "موقع براند",
-    "متجر إلكتروني",
-    "طلب واتساب",
-    "عرض منتجات",
-    "لوحة تحكم",
-    "أصحاب البراندات",
+    "brand website",
+    "online store",
+    "WhatsApp orders",
+    "product showcase",
+    "admin dashboard",
+    "small brands",
   ],
   robots: {
     index: true,
@@ -74,8 +74,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="ar"
-      dir="rtl"
+      lang="en"
+      dir="ltr"
       suppressHydrationWarning
       className={`${inter.variable} ${cairo.variable} ${geistMono.variable} h-full antialiased`}
     >

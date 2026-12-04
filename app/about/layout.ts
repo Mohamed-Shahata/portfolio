@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "عنّا",
+  title: "About",
   description:
-    "مواقع شيك لعرض المنتجات بطلب مباشر على واتساب ولوحة تحكم سهلة لأصحاب البراندات الصغيرة.",
+    "Sleek product showcase websites with WhatsApp ordering and easy dashboards for small and growing brands.",
 };
 
 export default function AboutLayout({
