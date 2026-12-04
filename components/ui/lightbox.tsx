@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { useCallback, useEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import { X } from "lucide-react";
 
@@ -13,41 +14,92 @@ export function Lightbox({
   alt: string;
   onClose: () => void;
 }) {
+  const onCloseRef = useRef(onClose);
+  const historyIdRef = useRef<string | null>(null);
+
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    document.body.style.overflow = "hidden";
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
-    };
+    onCloseRef.current = onClose;
   }, [onClose]);
 
-  return (
+  const requestClose = useCallback(() => {
+    if (
+      historyIdRef.current &&
+      window.history.state?.__lightboxId === historyIdRef.current
+    ) {
+      window.history.back();
+    } else {
+      onCloseRef.current();
+    }
+  }, []);
+
+  useEffect(() => {
+    if (
+      !historyIdRef.current ||
+      window.history.state?.__lightboxId !== historyIdRef.current
+    ) {
+      const id = Math.random().toString(36).slice(2);
+      historyIdRef.current = id;
+      window.history.pushState(
+        { ...(window.history.state ?? {}), __lightboxId: id },
+        "",
+      );
+    }
+
+    const handlePopState = () => {
+      historyIdRef.current = null;
+      onCloseRef.current();
+    };
+
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        requestClose();
+      }
+    };
+
+    window.addEventListener("popstate", handlePopState);
+    window.addEventListener("keydown", handleKey);
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      window.removeEventListener("popstate", handlePopState);
+      window.removeEventListener("keydown", handleKey);
+      document.body.style.overflow = "";
+    };
+  }, [requestClose]);
+
+  if (typeof document === "undefined") return null;
+
+  return createPortal(
     <div
-      className="fixed inset-0 z-100 flex items-center justify-center bg-background/90 p-6 backdrop-blur-sm"
-      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={alt}
+      className="fixed inset-0 z-100 flex items-center justify-center bg-background/90 p-4 backdrop-blur-sm sm:p-6"
+      onClick={requestClose}
     >
       <button
         type="button"
-        onClick={onClose}
+        onClick={(e) => {
+          e.stopPropagation();
+          requestClose();
+        }}
         aria-label="Close"
-        className="absolute right-5 top-5 flex size-10 items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:text-accent"
+        className="absolute end-4 top-4 z-10 flex size-11 cursor-pointer items-center justify-center rounded-full border border-border bg-surface text-foreground shadow-lg transition-colors hover:text-accent sm:end-5 sm:top-5"
       >
         <X className="size-5" />
       </button>
-      <div
-        className="relative h-full max-h-[85vh] w-full max-w-5xl"
+
+      <Image
+        src={src}
+        alt={alt}
+        width={1600}
+        height={1000}
+        sizes="95vw"
+        priority
         onClick={(e) => e.stopPropagation()}
-      >
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          sizes="90vw"
-          className="object-contain"
-        />
-      </div>
-    </div>
+        className="max-h-[85dvh] h-auto w-auto max-w-full rounded-xl object-contain shadow-2xl"
+      />
+    </div>,
+    document.body,
   );
 }
